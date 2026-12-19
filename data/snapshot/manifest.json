@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:28:26Z",
+  "generated_at": "2026-12-19T21:28:22Z",
   "base": "http://127.0.0.1:8100",
   "routes": {
     "/health": {
@@ -10,27 +10,27 @@
     "/summary": {
       "file": "summary.json",
       "status": "ok",
-      "bytes": 2295
+      "bytes": 2288
     },
     "/forecast?horizon=24": {
       "file": "forecast__horizon=24.json",
       "status": "ok",
-      "bytes": 140783
+      "bytes": 139335
     },
     "/forecast?horizon=48": {
       "file": "forecast__horizon=48.json",
       "status": "ok",
-      "bytes": 140138
+      "bytes": 138821
     },
     "/forecast?horizon=72": {
       "file": "forecast__horizon=72.json",
       "status": "ok",
-      "bytes": 139798
+      "bytes": 139203
     },
     "/profile": {
       "file": "profile.json",
       "status": "ok",
-      "bytes": 54214
+      "bytes": 54242
     },
     "/domain": {
       "file": "domain.json",
@@ -40,7 +40,7 @@
     "/coupling": {
       "file": "coupling.json",
       "status": "ok",
-      "bytes": 78208
+      "bytes": 78226
     },
     "/photolysis": {
       "file": "photolysis.json",
@@ -50,7 +50,7 @@
     "/inversion": {
       "file": "inversion.json",
       "status": "ok",
-      "bytes": 58772
+      "bytes": 58829
     },
     "/plume": {
       "file": "plume.json",
@@ -65,7 +65,7 @@
     "/uncertainty?horizon=24": {
       "file": "uncertainty__horizon=24.json",
       "status": "ok",
-      "bytes": 45327
+      "bytes": 45310
     },
     "/uncertainty?horizon=48": {
       "file": "uncertainty__horizon=48.json",
