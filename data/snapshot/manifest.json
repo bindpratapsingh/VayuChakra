@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:35:25Z",
+  "generated_at": "2026-12-27T22:26:39Z",
   "base": "http://127.0.0.1:8100",
   "routes": {
     "/health": {
@@ -10,52 +10,52 @@
     "/summary": {
       "file": "summary.json",
       "status": "ok",
-      "bytes": 2282
+      "bytes": 2170
     },
     "/forecast?horizon=24": {
       "file": "forecast__horizon=24.json",
       "status": "ok",
-      "bytes": 140358
+      "bytes": 139568
     },
     "/forecast?horizon=48": {
       "file": "forecast__horizon=48.json",
       "status": "ok",
-      "bytes": 138837
+      "bytes": 138643
     },
     "/forecast?horizon=72": {
       "file": "forecast__horizon=72.json",
       "status": "ok",
-      "bytes": 140247
+      "bytes": 140350
     },
     "/profile": {
       "file": "profile.json",
       "status": "ok",
-      "bytes": 54404
+      "bytes": 54431
     },
     "/domain": {
       "file": "domain.json",
       "status": "ok",
-      "bytes": 53875
+      "bytes": 45375
     },
     "/coupling": {
       "file": "coupling.json",
       "status": "ok",
-      "bytes": 78496
+      "bytes": 78529
     },
     "/photolysis": {
       "file": "photolysis.json",
       "status": "ok",
-      "bytes": 31407
+      "bytes": 31390
     },
     "/inversion": {
       "file": "inversion.json",
       "status": "ok",
-      "bytes": 58804
+      "bytes": 58803
     },
     "/plume": {
       "file": "plume.json",
       "status": "ok",
-      "bytes": 25524
+      "bytes": 9219
     },
     "/plume/calibration": {
       "file": "plume__calibration.json",
@@ -65,7 +65,7 @@
     "/uncertainty?horizon=24": {
       "file": "uncertainty__horizon=24.json",
       "status": "ok",
-      "bytes": 45156
+      "bytes": 45115
     },
     "/uncertainty?horizon=48": {
       "file": "uncertainty__horizon=48.json",
@@ -92,21 +92,21 @@
       "status": "retained",
       "bytes": 1773,
       "reason": "HTTP 503",
-      "retained_age_hours": 0.1
+      "retained_age_hours": 0.4
     },
     "/scenario?kind=district": {
       "file": "scenario__kind=district.json",
       "status": "retained",
       "bytes": 4857,
       "reason": "HTTP 503",
-      "retained_age_hours": 0.1
+      "retained_age_hours": 0.4
     },
     "/dss": {
       "file": "dss.json",
       "status": "retained",
       "bytes": 1184,
       "reason": "HTTP 503",
-      "retained_age_hours": 0.1
+      "retained_age_hours": 0.4
     }
   }
 }
